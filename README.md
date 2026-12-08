@@ -1,10 +1,9 @@
-# UE_1_Practice
+# Cornerless
 
-UE_1_Practice is a third-person Unreal Engine 5.7 game project built to explore level design,
+UE_1_Practice - Cornerless is a third-person Unreal Engine 5.7 game project built to explore level design,
 environment art, movement, interaction, and gameplay experimentation.
 
-The project uses Unreal Engine's Third Person template as a foundation and contains several
-environment prototypes, tests, and progression levels.
+The name was used as a joke for me cutting corners and doing sloppy job during creation, hence - Cornerless
 
 ## Levels
 
