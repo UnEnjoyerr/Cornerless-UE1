@@ -16,6 +16,8 @@ environment prototypes, tests, and progression levels.
 | Indiana Jones Ahh | `Content/Levels/IndianaJonesAhh.umap` | Spleen camera level (Broken and i cant fix it for a month help) |
 | Gmod Jr. | `Content/Levels/GmodJr.umap` | Experimental level for Main menu and animation posing for it too |
 | Victory | `Content/Levels/Victory.umap` | Victory level with shitton of coins |
+| Credits | `Content/Levels/FinalFinal1/CRED/CredTY.umap` | Credits and museum showcase |
+| Upside Down | `Content/Levels/FinalFinal1/UD/Upside_Down.umap` | Blueprint showcase exploring first-person and top-down camera ideas with tile-based movement |
 
 
 ## Project Structure
